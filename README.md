@@ -76,6 +76,7 @@ The pipeline begins with maintenance logs, performs semantic extraction using a 
 
 ![Knowledge Graph Schema]
 
+```text
 (:Car)
    |
    | HAS_LOG
@@ -88,6 +89,7 @@ AFFECTS  (:FaultSubtype) ---- IS_A ----> (:FaultCategory)
    |             ^
    v             |
 (:Component) ---- HAS_FAULT
+```
 
 The semantic graph models relationships between railcars, maintenance logs, equipment components, detected fault subtypes, and fault categories. This graph-centric representation enables explainable maintenance reasoning, efficient graph traversal, and natural-language querying through the AI Maintenance Assistant.
 
